@@ -1,5 +1,5 @@
 # Development image. All build/test/lint commands run inside this container.
-FROM golang:1.27.4-bookworm
+FROM golang:1.27.5-bookworm
 
 # staticcheck is installed as a prebuilt tool in the image; it is not a module dependency.
 # Pin to a release that supports the Go version above.
